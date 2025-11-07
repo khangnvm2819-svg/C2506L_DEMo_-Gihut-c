@@ -1,0 +1,18 @@
+#include <stdio.h>
+#include <ctype.h>
+
+int main() {
+    char c;
+    printf("Nhap 1 ky tu: ");
+    scanf(" %c", &c);
+
+    if (isupper(c))
+        printf("Chuyen thanh: %c\n", tolower(c));
+    else if (islower(c))
+        printf("Chuyen thanh: %c\n", toupper(c));
+    else
+        printf("Khong phai chu cai\n");
+
+    return 0;
+}
+

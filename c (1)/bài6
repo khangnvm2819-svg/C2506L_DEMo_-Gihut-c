@@ -1,0 +1,22 @@
+#include <stdio.h>
+
+int main() {
+    int a, b, c;
+    printf("Nhap 3 canh tam giac: ");
+    scanf("%d%d%d", &a, &b, &c);
+
+    if (a + b > c && a + c > b && b + c > a) {
+        if (a == b && b == c)
+            printf("1 (Tam giac deu)\n");
+        else if (a == b || b == c || a == c)
+            printf("2 (Tam giac can)\n");
+        else if (a*a + b*b == c*c || a*a + c*c == b*b || b*b + c*c == a*a)
+            printf("3 (Tam giac vuong)\n");
+        else
+            printf("4 (Tam giac thuong)\n");
+    } else {
+        printf("0 (Khong phai tam giac)\n");
+    }
+
+    return 0;
+}

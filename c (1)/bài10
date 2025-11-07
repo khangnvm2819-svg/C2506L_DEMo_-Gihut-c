@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+int main() {
+    int a, b;
+    char op;
+
+    printf("Nhap a, b va toan tu: ");
+    scanf("%d %d %c", &a, &b, &op);
+
+    switch (op) {
+        case '+': printf("%d + %d = %d\n", a, b, a + b); break;
+        case '-': printf("%d - %d = %d\n", a, b, a - b); break;
+        case '*': printf("%d * %d = %d\n", a, b, a * b); break;
+        case '/':
+            if (b != 0)
+                printf("%d / %d = %.2f\n", a, b, (float)a / b);
+            else
+                printf("Loi: chia cho 0!\n");
+            break;
+        default:
+            printf("Toan tu khong hop le!\n");
+    }
+
+    return 0;
+}

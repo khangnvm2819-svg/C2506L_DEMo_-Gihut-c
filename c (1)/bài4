@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+int main() {
+    int n;
+    printf("Nhap N = ");
+    scanf("%d", &n);
+
+    if (n < 10 || n > 20)
+        printf("N khong thuoc [10,20]\n");
+    else
+        printf("N thuoc [10,20]\n");
+
+    return 0;
+}
